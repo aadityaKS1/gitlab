@@ -11,3 +11,7 @@ This repository is created to practice Git and GitHub collaboration.
 ## Contributors
 - Developer 1
 - Developer 2
+
+## Feature 1
+
+This change was made in feature-1 branch.
