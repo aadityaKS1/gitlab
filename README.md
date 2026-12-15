@@ -15,3 +15,9 @@ This repository is created to practice Git and GitHub collaboration.
 ## Feature 1
 
 This change was made in feature-1 branch.
+
+## Squash Merge Practice
+
+Learning Git collaboration.
+
+- Understanding squash merge
